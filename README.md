@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @grs89
-- 👀 I’m interested in learning about Cloud, devops, pyton, javascript, java,and more
+- 👀 I’m interested in learning about Cloud, devops, go, pyton, javascript and more
 - 🌱 I'm currently learning a little bit of everything.
 
 
